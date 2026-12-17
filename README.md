@@ -1,8 +1,8 @@
 <picture><img src="docs/logo.svg" alt="Gauge Screen" width="420"></picture>
 
 Shows gauge pages full screen on a small second monitor. Page 1 has every gauge
-from the top panel: 18 dials, one bar per CPU core, and the Claude weekly and
-Fable limits. Page 2 follows the local LLM server run by
+from the top panel: 18 dials, one bar per CPU core, and the
+[Claude weekly and Fable limits](https://github.com/mamounalghaslan/qml-claude-usage-bars). Page 2 follows the local LLM server run by
 [Syncyard](https://github.com/mamounalghaslan/syncyard) — Basalt or llama.cpp, whichever
 answers on its port. Page 3 is the mascot.
 
@@ -73,7 +73,7 @@ Two eyes and a mouth that live on this machine. The colour is heat: white, yello
 orange and red at 60, 70, 80 and 90 °C, for the hotter of CPU and GPU. Every 8 to 20
 seconds it does something picked at random from what fits the moment: idle acts when
 all is calm, others for CPU or GPU load, heat, loud fans, full memory, big downloads
-or nearly used-up Claude limits. It sleeps while the screen is locked.
+or nearly used-up [Claude limits](https://github.com/mamounalghaslan/qml-claude-usage-bars). It sleeps while the screen is locked.
 
 To see an act now (names are in `qml/mascot.js`):
 
