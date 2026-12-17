@@ -2,7 +2,8 @@
 
 Shows gauge pages full screen on a small second monitor. Page 1 has every gauge
 from the top panel: 18 dials, one bar per CPU core, and the Claude weekly and
-Fable limits. Page 2 follows a local LLM server — Basalt or llama.cpp, whichever
+Fable limits. Page 2 follows the local LLM server run by
+[Syncyard](https://github.com/mamounalghaslan/syncyard) — Basalt or llama.cpp, whichever
 answers on its port. Page 3 is the mascot.
 
 - **Switch pages:** Super+G goes to the next page, and from the last back to the
@@ -24,7 +25,7 @@ answers on its port. Page 3 is the mascot.
 
 ## The Syncyard page
 
-Follows the model Syncyard is running. Syncyard runs one model at a time, on the
+Follows the model [Syncyard](https://github.com/mamounalghaslan/syncyard) is running. Syncyard runs one model at a time, on the
 port of its runtime — 9931 for llama.cpp, 9932 for Basalt — so the page looks for
 a server on both, and follows whichever answers. It probes at startup, and again
 whenever the server stops answering or stops being the one it was: Basalt when its
