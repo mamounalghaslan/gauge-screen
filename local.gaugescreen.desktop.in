@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Gauge Screen
+Comment=Show all system gauges full screen on the small monitor
+Exec=@BIN@
+Icon=utilities-system-monitor
+Categories=System;Monitor;
+StartupNotify=false
